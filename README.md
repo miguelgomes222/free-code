@@ -1,3 +1,4 @@
+curl... /install.sh
 <p align="center">
   <img src="assets/screenshot.png" alt="free-code" width="720" />
 </p>
